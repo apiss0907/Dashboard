@@ -1,6 +1,6 @@
 // Service worker: menyimpan kerangka aplikasi supaya bisa dibuka cepat / saat offline.
 // Data keuangan TIDAK disimpan di sini; permintaan ke Apps Script selalu lewat jaringan.
-const CACHE = 'dashboard-v1';
+const CACHE = 'dashboard-v4';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
